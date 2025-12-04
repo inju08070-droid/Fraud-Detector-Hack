@@ -1,23 +1,2 @@
-
-
-.streamlit/
-pycache/
-
-
-*.pkl
-*.joblib
-model/
-
-
-
-venv/
-.env
-.venv
-
-
-
-.DS_Store
-
-
-
-firebase_helper.py
+# Created by venv; see https://docs.python.org/3/library/venv.html
+*
